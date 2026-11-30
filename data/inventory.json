@@ -1,0 +1,112 @@
+[
+  {
+    "name": "analise-clientes-olist-sql",
+    "description": "Retenção de clientes com 99 mil pedidos reais do Olist: PostgreSQL no Docker, SQL (RFM, coorte, janelas) e Python.",
+    "language": "Jupyter Notebook",
+    "fork": false,
+    "archived": false,
+    "visibility": "public",
+    "owner": {
+      "login": "mbenchimol28"
+    }
+  },
+  {
+    "name": "audio-transcriber-public",
+    "description": "Transcrição local no Windows com Whisper Large-v3, identificação de falantes e exportação TXT e SRT.",
+    "language": "Python",
+    "fork": false,
+    "archived": false,
+    "visibility": "public",
+    "owner": {
+      "login": "mbenchimol28"
+    }
+  },
+  {
+    "name": "dashboard-financeiro-powerbi",
+    "description": "Painel de finanças pessoais em Power BI (PBIP) com dados fictícios, gerador em Python e relatório com planejamento",
+    "language": "HTML",
+    "fork": false,
+    "archived": false,
+    "visibility": "public",
+    "owner": {
+      "login": "mbenchimol28"
+    }
+  },
+  {
+    "name": "foco-video-sql",
+    "description": "Análise de dados do YouTube com SQLite, dashboard e planilha de demonstração.",
+    "language": "Python",
+    "fork": false,
+    "archived": false,
+    "visibility": "public",
+    "owner": {
+      "login": "mbenchimol28"
+    }
+  },
+  {
+    "name": "hangmangame",
+    "description": "Hangman Game Python",
+    "language": "Python",
+    "fork": false,
+    "archived": false,
+    "visibility": "public",
+    "owner": {
+      "login": "mbenchimol28"
+    }
+  },
+  {
+    "name": "leis",
+    "description": "Todas as leis do Brasil",
+    "language": null,
+    "fork": true,
+    "archived": false,
+    "visibility": "public",
+    "owner": {
+      "login": "mbenchimol28"
+    }
+  },
+  {
+    "name": "mbenchimol28",
+    "description": "README do meu perfil",
+    "language": null,
+    "fork": false,
+    "archived": false,
+    "visibility": "public",
+    "owner": {
+      "login": "mbenchimol28"
+    }
+  },
+  {
+    "name": "mbenchimol28.github.io",
+    "description": "Portfólio de Michel Benchimol: dados, BI e software",
+    "language": "JavaScript",
+    "fork": false,
+    "archived": false,
+    "visibility": "public",
+    "owner": {
+      "login": "mbenchimol28"
+    }
+  },
+  {
+    "name": "pulso-musical-nosql",
+    "description": "Análise de escuta e catálogo musical com MongoDB, dashboard e Excel.",
+    "language": "Python",
+    "fork": false,
+    "archived": false,
+    "visibility": "public",
+    "owner": {
+      "login": "mbenchimol28"
+    }
+  },
+  {
+    "name": "reclamacoes-consumidor-gov",
+    "description": "4 milhões de reclamações do consumidor.gov.br: ETL em Python, DuckDB, SQL, painel em Streamlit e regressão logística.",
+    "language": "Jupyter Notebook",
+    "fork": false,
+    "archived": false,
+    "visibility": "public",
+    "owner": {
+      "login": "mbenchimol28"
+    }
+  }
+]

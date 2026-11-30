@@ -1,33 +1,36 @@
-import { categories, matches } from './api.mjs';
-import { projects } from './data/projects.mjs';
+import { matches } from './catalog-filter.mjs';
 
 const form = document.querySelector('#filters');
 const query = document.querySelector('#query');
 const category = document.querySelector('#category');
 const results = document.querySelector('#results');
 const empty = document.querySelector('#empty');
-const reset = document.querySelector('#clear-filters');
 const cards = new Map([...document.querySelectorAll('[data-project]')].map(el => [el.dataset.project, el]));
 const number = new Intl.NumberFormat('pt-BR');
 
+// A página continua navegável e pesquisável se o endpoint estiver indisponível.
+let projects = [...cards].map(([id, card]) => ({
+  id, category: card.dataset.category, name: card.querySelector('h3').textContent,
+  description: card.querySelector('.description').textContent,
+  stack: [...card.querySelectorAll('.stack li')].map(li => li.textContent)
+}));
+
 function render() {
-  const term = query.value.trim();
-  const area = category.value;
   let count = 0;
   for (const project of projects) {
-    const shown = matches(project, area, term);
+    const shown = matches(project, category.value, query.value.trim());
     cards.get(project.id).hidden = !shown;
     count += Number(shown);
   }
-  results.textContent = number.format(count) + (count === 1 ? ' projeto' : ' projetos');
+  results.textContent = number.format(count) + (count === 1 ? ' repositório' : ' repositórios');
   empty.hidden = count > 0;
 }
 
 function readUrl() {
   const params = new URL(location.href).searchParams;
-  const area = params.get('category');
   query.value = (params.get('q') || '').slice(0, query.maxLength);
-  category.value = categories.includes(area) ? area : '';
+  category.value = params.get('category') || '';
+  if (category.selectedIndex < 0) category.value = '';
   render();
 }
 
@@ -47,7 +50,7 @@ form.addEventListener('submit', event => {
   event.preventDefault();
   update();
 });
-reset.addEventListener('click', () => {
+document.querySelector('#clear-filters').addEventListener('click', () => {
   form.reset();
   update();
   query.focus();
@@ -55,3 +58,18 @@ reset.addEventListener('click', () => {
 window.addEventListener('popstate', readUrl);
 readUrl();
 form.hidden = false;
+
+try {
+  const response = await fetch('./api/v1/projects.json');
+  if (response.ok) {
+    const payload = await response.json();
+    if (Array.isArray(payload.projects) && payload.projects.length === cards.size &&
+        new Set(payload.projects.map(({ id }) => id)).size === cards.size &&
+        payload.projects.every(({ id }) => cards.has(id))) {
+      projects = payload.projects;
+      render();
+    }
+  }
+} catch {
+  // A navegação já usa os dados publicados no HTML.
+}

@@ -3,6 +3,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: '19 11 * * *'
 permissions:
   contents: read
   pages: write
@@ -19,7 +21,9 @@ jobs:
         with:
           node-version: 22
       - run: npm test
-      - run: npm run build
+      - run: npm run build -- --github
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

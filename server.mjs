@@ -6,9 +6,11 @@ import { catalog, problem } from './api.mjs';
 const mime = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8',
   '.mjs': 'text/javascript; charset=utf-8', '.webp': 'image/webp', '.svg': 'image/svg+xml',
-  '.woff2': 'font/woff2'
+  '.woff2': 'font/woff2', '.png': 'image/png'
 };
 const port = Number(process.env.PORT || 4173);
+const dist = new URL('./dist/', import.meta.url);
+const { projects } = JSON.parse(await readFile(new URL('api/v1/projects.json', dist), 'utf8'));
 const server = createServer(async (request, response) => {
   response.setHeader('X-Content-Type-Options', 'nosniff');
   const json = ({ status, body }) => {
@@ -21,11 +23,11 @@ const server = createServer(async (request, response) => {
   }
   try {
     const url = new URL(request.url, 'http://localhost');
-    if (url.pathname.startsWith('/api/')) return json(catalog(url));
-    const path = url.pathname === '/' ? '/index.html' : url.pathname;
+    if (url.pathname.startsWith('/api/')) return json(catalog(url, projects));
+    const path = url.pathname.endsWith('/') ? url.pathname + 'index.html' : url.pathname;
     const type = mime[extname(path)];
     if (!type || !/^\/[A-Za-z0-9/_\-.]+$/.test(path)) return json(problem(404, 'not_found', 'Página indisponível.'));
-    const file = await readFile(new URL('./dist' + path, import.meta.url));
+    const file = await readFile(new URL('.' + path, dist));
     response.writeHead(200, { 'Content-Type': type });
     response.end(request.method === 'HEAD' ? undefined : file);
   } catch (error) {
