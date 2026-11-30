@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f0e6">
+  <meta name="description" content="Projetos de dados, Business Intelligence e software de Michel Benchimol.">
+  <title>Michel Benchimol · Dados e BI</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#principal">Pular para o conteúdo</a>
+  <header class="masthead wrap">
+    <a class="identity" href="./">Michel Benchimol<span aria-hidden="true">.</span></a>
+    <nav aria-label="Navegação principal">
+      <a href="#projetos">Projetos</a><a href="#sobre">Sobre</a>
+      <a href="https://github.com/mbenchimol28">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main id="principal" tabindex="-1">
+    <section class="hero wrap" aria-labelledby="intro">
+      <div>
+        <h1 id="intro">Dados para<br>decisões reais<span>.</span></h1>
+        <p>Sou Michel Benchimol. Uso SQL, Python e Power BI para analisar retenção, atendimento e comportamento de consumo.</p>
+        <a class="button" href="#projetos">Explorar projetos <span aria-hidden="true">↓</span></a>
+      </div>
+      <article class="feature">
+        <div class="feature-visual">
+          <img src="./media/olist.webp" alt="Avaliação média por faixa de atraso ou antecedência nas entregas do Olist" width="900" height="540" fetchpriority="high">
+        </div>
+        <div class="feature-text">
+          <div>
+            <h2>Retenção no e-commerce</h2>
+            <p>Nota média de 4,17 no prazo e 1,71 com mais de 10 dias de atraso.</p>
+          </div>
+          <div class="feature-links"><!-- feature-links --></div>
+        </div>
+      </article>
+    </section>
+    <section class="wrap section" id="projetos" aria-labelledby="catalogo">
+      <div class="section-head">
+        <h2 id="catalogo">Projetos</h2>
+        <p>Estudos, ferramentas e acervos públicos com código e documentação.</p>
+      </div>
+      <form id="filters" class="filters" action="#projetos" hidden>
+        <div class="search">
+          <label for="query">Buscar no portfólio</label>
+          <input id="query" name="q" type="search" maxlength="100" autocomplete="off" placeholder="Nome, assunto ou tecnologia…">
+        </div>
+        <div>
+          <label for="category">Área</label>
+          <select id="category" name="category"><option value="">Todas</option><!-- categories --></select>
+        </div>
+        <button type="button" id="clear-filters">Limpar filtros</button>
+      </form>
+      <p id="results" class="result-count" role="status"><!-- count --> projetos</p>
+      <p id="empty" class="empty" hidden>Nenhum projeto encontrado. Tente outro termo ou limpe os filtros.</p>
+      <div class="projects"><!-- projects --></div>
+    </section>
+    <section class="about" id="sobre" aria-labelledby="about-title">
+      <div class="wrap about-content">
+        <h2 id="about-title">Sobre mim</h2>
+        <div>
+          <p>Estudo Ciência de Dados na Estácio e busco minha primeira vaga em Análise de Dados ou BI. Minha experiência em vendas B2B e atendimento envolve acompanhar carteiras, entender por que clientes deixam de comprar e interpretar indicadores de satisfação.</p>
+          <p>Nos meus projetos, documento o que a base permite concluir, as limitações de cada análise e como reproduzir os resultados.</p>
+          <a class="plain-link" href="https://github.com/mbenchimol28">Ver meu perfil no GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <span>Michel Benchimol</span><a href="#principal">Voltar ao topo <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>
