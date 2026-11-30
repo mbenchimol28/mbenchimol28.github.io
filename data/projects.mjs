@@ -25,7 +25,10 @@ export const projects = [
     metric: ['5 páginas', 'em Power BI'],
     demo: 'https://mbenchimol28.github.io/dashboard-financeiro-powerbi/', action: 'Abrir demonstração',
     highlights: ['Receitas, despesas, saldo e utilização dos cartões em um único painel.', 'Mais de 30 medidas DAX com regras de negócio documentadas.', 'A demonstração usa dados fictícios.'],
-    resources: [['Ler relatório financeiro', 'https://github.com/mbenchimol28/dashboard-financeiro-powerbi/blob/main/RELATORIO.md']]
+    resources: [
+      ['Baixar projeto Power BI', 'https://mbenchimol28.github.io/dashboard-financeiro-powerbi/power-bi.zip'],
+      ['Ler relatório financeiro', 'https://github.com/mbenchimol28/dashboard-financeiro-powerbi/blob/main/RELATORIO.md']
+    ]
   },
   {
     id: 'foco-video-sql', name: 'Foco Vídeo', category: 'Dados & BI',
