@@ -25,4 +25,4 @@ O build de produção consulta todos os repositórios públicos da conta no GitH
 
 O build local usa o inventário público versionado. Para consultar o GitHub, rode `node build.mjs --github`. Em CI, o workflow fornece `GITHUB_TOKEN` apenas ao processo de build. A atualização diária do catálogo e as publicações por push não dependem do computador do autor. Os links de demonstração de vídeo e música apontam para os recortes públicos.
 
-Abra `dist/index.html` para ler o catálogo após o build ou use `npm start` para testar busca e filtros. Cada repositório tem uma página em `/projetos/<id>/` com sua apresentação. As demonstrações públicas dos três painéis podem ser visualizadas nas próprias páginas do portfólio.
+Abra `dist/index.html` para ler o catálogo após o build ou use `npm start` para testar busca e filtros. Cada repositório tem uma página em `/projetos/<id>/` com sua apresentação. As demonstrações públicas de Foco Vídeo, Pulso Musical, Finanças e Reclamações podem ser visualizadas nas páginas do portfólio.

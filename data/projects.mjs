@@ -14,7 +14,7 @@ export const projects = [
     stack: ['Python', 'DuckDB', 'Streamlit'],
     image: 'consumidor.webp', alt: 'Painel Streamlit com indicadores de volume e resolução de reclamações',
     metric: ['4 milhões', 'de reclamações analisadas'],
-    demo: 'https://github.com/mbenchimol28/reclamacoes-consumidor-gov/blob/main/reports/prints/painel.png', action: 'Ver painel',
+    demo: 'https://mbenchimol28.github.io/reclamacoes-consumidor-gov/', action: 'Ver painel',
     highlights: ['ETL em Python para os arquivos públicos mensais.', 'Recortes por setor, empresa e tema no Streamlit.', 'Regressão logística para explorar fatores associados à resolução.']
   },
   {
@@ -26,7 +26,7 @@ export const projects = [
     demo: 'https://mbenchimol28.github.io/dashboard-financeiro-powerbi/', action: 'Abrir demonstração',
     highlights: ['Receitas, despesas, saldo e utilização dos cartões em um único painel.', 'Mais de 30 medidas DAX com regras de negócio documentadas.', 'A demonstração usa dados fictícios.'],
     resources: [
-      ['Baixar projeto Power BI', 'https://mbenchimol28.github.io/dashboard-financeiro-powerbi/power-bi.zip'],
+      ['Baixar Power BI para desktop e telefone', 'https://mbenchimol28.github.io/dashboard-financeiro-powerbi/power-bi.zip'],
       ['Ler relatório financeiro', 'https://github.com/mbenchimol28/dashboard-financeiro-powerbi/blob/main/RELATORIO.md']
     ]
   },
@@ -38,7 +38,7 @@ export const projects = [
     metric: ['3.951', 'vídeos na amostra pública'],
     demo: 'https://mbenchimol28.github.io/foco-video-sql/', action: 'Abrir demonstração',
     highlights: ['Rankings de vídeos e canais, com filtros de período e categoria.', 'Carga e reconciliação reproduzíveis com PostgreSQL e R.', 'Amostra pública de Tisha Nawani, sob CC BY 4.0.'],
-    resources: [['Baixar projeto Power BI', 'https://mbenchimol28.github.io/foco-video-sql/power-bi.zip']]
+    resources: [['Baixar Power BI para desktop e telefone', 'https://mbenchimol28.github.io/foco-video-sql/power-bi.zip']]
   },
   {
     id: 'pulso-musical-nosql', name: 'Pulso Musical', category: 'Dados & BI',
@@ -48,7 +48,7 @@ export const projects = [
     metric: ['106.574', 'faixas no catálogo público'],
     demo: 'https://mbenchimol28.github.io/pulso-musical-nosql/', action: 'Abrir demonstração',
     highlights: ['Rankings de faixas e artistas, com recortes por gênero.', 'MongoDB, Power BI e R integram análise, visualização e conferência.', 'Dados públicos do Free Music Archive.'],
-    resources: [['Baixar projeto Power BI', 'https://mbenchimol28.github.io/pulso-musical-nosql/power-bi.zip']]
+    resources: [['Baixar Power BI para desktop e telefone', 'https://mbenchimol28.github.io/pulso-musical-nosql/power-bi.zip']]
   },
   {
     id: 'audio-transcriber-public', name: 'Audio Transcriber', category: 'Software',

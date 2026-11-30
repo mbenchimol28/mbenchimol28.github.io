@@ -16,7 +16,7 @@ const escape = value => String(value).replace(/[&<>"']/g, char => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
 }[char]));
 const localProject = ({ id }) => './projetos/' + id + '/index.html';
-const embedded = new Set(['foco-video-sql', 'pulso-musical-nosql', 'dashboard-financeiro-powerbi']);
+const embedded = new Set(['foco-video-sql', 'pulso-musical-nosql', 'dashboard-financeiro-powerbi', 'reclamacoes-consumidor-gov']);
 const projectLinks = project => (
   (project.demo ? `<a class="action" href="${escape(project.demo)}" aria-label="${escape(project.action + ' — ' + project.name)}">${escape(project.action)} <span aria-hidden="true">↗</span></a>` : '') +
   `<a class="text-link" href="${escape(project.repository)}" aria-label="Repositório no GitHub — ${escape(project.name)}">GitHub <span aria-hidden="true">↗</span></a>`
